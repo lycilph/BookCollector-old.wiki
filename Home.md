@@ -6,3 +6,6 @@ Screens
 * Import
 * Tools
 * Settings
+
+Start sequence
+* Application - OnStartup
