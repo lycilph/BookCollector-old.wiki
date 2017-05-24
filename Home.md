@@ -4,8 +4,8 @@ Screens
 * Start
 * Main
 * Import
-* Tools
-* Settings
+* Tools (Flyout window on the shell)
+* Settings (???)
 
 Start sequence
 * Application - OnStartup
@@ -13,4 +13,5 @@ Start sequence
 * Initialize application controller
 * Show shell
     * When loaded send -> ShellLoaded message
-    * ApplicationController -> handles ShellLoaded message and shows correct page
+* ApplicationController
+    * handles ShellLoaded message and shows correct page
