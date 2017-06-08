@@ -1,10 +1,9 @@
 This is a description of the structure of BookCollector
 
 Screens
-* Start
-* Main
+* Collections
+* Books
 * Import
-* Tools (Flyout window on the shell)
-* Settings (???)
+* Settings (flyout)
 
 [Start sequence](https://github.com/lycilph/BookCollector/wiki/Application-start-sequence)
