@@ -5,5 +5,6 @@ Screens
 * Books
 * Import
 * Settings (flyout)
+* Web
 
 [Start sequence](https://github.com/lycilph/BookCollector/wiki/Application-start-sequence)
